@@ -1,6 +1,8 @@
 # AI Job Description & Interview Prep Copilot
 
 A Generative AI interview preparation assistant built with **Python**, **Google Gemini API (`gemini-2.5-flash`)**, **Pydantic**, and **Streamlit**. It converts unstructured job descriptions into structured skill roadmaps, generates role-specific technical questions, and grades candidate answers with actionable feedback.
+## Application Preview
+![AI Interview Prep Copilot UI Preview](app_preview.png)
 
 ## System Architecture
 
